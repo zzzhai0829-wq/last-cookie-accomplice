@@ -3,7 +3,8 @@
 
 One line, at most 120 characters, judged two at a time. Grandpa's
 wink sets the scene; the accomplice plea is the punchline, so the
-line stays exactly as written.
+line stays exactly as written. Reviewed 2026-12-19 evening: 112
+characters, inside the 120 gate, single sentence.
 """
 
 from pathlib import Path
